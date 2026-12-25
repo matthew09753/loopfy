@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#451a03"/>
+      <stop offset="55%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#0b0b0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  
+        <path d="M0,360 C150,240 280,450 450,310 C520,255 570,280 600,260 L600,600 L0,600 Z" fill="#fbbf24" fill-opacity="0.34"/>
+        <path d="M0,420 C180,320 320,510 500,370 C550,330 580,340 600,330 L600,600 L0,600 Z" fill="#ffffff" fill-opacity="0.14"/>
+        <circle cx="430" cy="175" r="78" fill="#fbbf24" fill-opacity="0.5"/>
+        
+  
+  
+        <rect x="42" y="42" width="125" height="38" rx="19" fill="#000000" fill-opacity="0.38"/>
+        <text x="59" y="67" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="16" fill="#ffffff" letter-spacing="1.5">AKUSTIK</text>
+        
+</svg>

@@ -1,0 +1,673 @@
+{
+  "artists": [
+    {
+      "id": 1,
+      "name": "Senja Analog",
+      "bio": "Kolektif lo-fi & chillhop asal Bandung yang meramu suara hujan, piano hangat, dan beat santai untuk teman belajar maupun bekerja malam.",
+      "avatar_url": "/media/covers/artist-1.svg",
+      "banner_color": "#264653",
+      "verified": 1,
+      "monthly_listeners": 842500,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 2,
+      "name": "Neon Jakarta",
+      "bio": "Duo synthwave & retropop yang terinspirasi lampu jalan Sudirman saat tengah malam, memadukan arpeggio analog dan drum elektronik tajam.",
+      "avatar_url": "/media/covers/artist-2.svg",
+      "banner_color": "#4a1d6b",
+      "verified": 1,
+      "monthly_listeners": 1294000,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 3,
+      "name": "Laras Hati",
+      "bio": "Penyanyi-penulis lagu akustik indie dengan petikan gitar lembut dan lirik reflektif tentang pulang, kopi sore, dan ruang tenang.",
+      "avatar_url": "/media/covers/artist-3.svg",
+      "banner_color": "#7f4f24",
+      "verified": 1,
+      "monthly_listeners": 615300,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 4,
+      "name": "Ruang Resonansi",
+      "bio": "Produser deep house & ambient elektronik yang fokus pada tekstur atmosferik, bass dalam, dan progresi akord yang mengalir.",
+      "avatar_url": "/media/covers/artist-4.svg",
+      "banner_color": "#14532d",
+      "verified": 1,
+      "monthly_listeners": 503200,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 5,
+      "name": "Kopi & Vinyl",
+      "bio": "Kuartet jazz cafe & bossa nova yang menghidupkan kembali nuansa klasik piringan hitam dengan sentuhan modern yang ringan.",
+      "avatar_url": "/media/covers/artist-5.svg",
+      "banner_color": "#7c2d12",
+      "verified": 1,
+      "monthly_listeners": 419800,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 6,
+      "name": "Awan Timur",
+      "bio": "Proyek dream pop & city pop bernuansa nostalgik, cocok menemani perjalanan pulang di sore hari atau akhir pekan di pesisir.",
+      "avatar_url": "/media/covers/artist-6.svg",
+      "banner_color": "#1e3a5f",
+      "verified": 1,
+      "monthly_listeners": 956400,
+      "created_at": "2026-12-25 07:09:56"
+    }
+  ],
+  "albums": [
+    {
+      "id": 1,
+      "artist_id": 1,
+      "title": "Catatan Hujan Tengah Malam",
+      "cover_url": "/media/covers/album-1.svg",
+      "release_year": 2025,
+      "genre": "Lo-Fi",
+      "accent_color": "#2a9d8f",
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 2,
+      "artist_id": 2,
+      "title": "Jalan Sudirman 2088",
+      "cover_url": "/media/covers/album-2.svg",
+      "release_year": 2026,
+      "genre": "Synthwave",
+      "accent_color": "#a855f7",
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 3,
+      "artist_id": 3,
+      "title": "Pulang Sebelum Senja",
+      "cover_url": "/media/covers/album-3.svg",
+      "release_year": 2025,
+      "genre": "Akustik",
+      "accent_color": "#d97706",
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 4,
+      "artist_id": 4,
+      "title": "Gema Ruang Kosong",
+      "cover_url": "/media/covers/album-4.svg",
+      "release_year": 2026,
+      "genre": "Elektronik",
+      "accent_color": "#10b981",
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 5,
+      "artist_id": 5,
+      "title": "Sore di Meja Sudut",
+      "cover_url": "/media/covers/album-5.svg",
+      "release_year": 2024,
+      "genre": "Jazz",
+      "accent_color": "#ea580c",
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 6,
+      "artist_id": 6,
+      "title": "Langit Jingga Pesisir",
+      "cover_url": "/media/covers/album-6.svg",
+      "release_year": 2026,
+      "genre": "City Pop",
+      "accent_color": "#3b82f6",
+      "created_at": "2026-12-25 07:09:56"
+    }
+  ],
+  "tracks": [
+    {
+      "id": 1,
+      "album_id": 1,
+      "artist_id": 1,
+      "title": "Rintik di Jendela",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-01-lofi-rain.wav",
+      "cover_url": "/media/covers/album-1.svg",
+      "genre": "Lo-Fi",
+      "bpm": 78,
+      "lyrics": "Lampu meja masih menyala pelan\nRintik turun di kaca depan\nSecangkir teh mulai menghangat\nMalam ini biarlah terasa lambat\n\nTutup mata, tarik napas dalam\nBiarkan resah larut dalam diam\nEsok hari masih panjang terbentang\nSekarang cukup nikmati suara tenang",
+      "play_count": 184322,
+      "track_number": 1,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 2,
+      "album_id": 1,
+      "artist_id": 1,
+      "title": "Lampu Kuning Kamar",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-02-lofi-lamp.wav",
+      "cover_url": "/media/covers/album-1.svg",
+      "genre": "Lo-Fi",
+      "bpm": 82,
+      "lyrics": "Detak jam dinding bersahut-sahutan\nLembar catatan penuh coretan\nCahaya kuning jatuh di lantai\nMenemani pikiran yang mulai santai\n\nDi antara jeda suara kota\nAda ruang kecil untuk bermimpi\nJangan terburu mengejar pagi\nNikmati saja irama malam ini",
+      "play_count": 142102,
+      "track_number": 2,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 3,
+      "album_id": 2,
+      "artist_id": 2,
+      "title": "Neon Sudirman",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-03-synth-neon.wav",
+      "cover_url": "/media/covers/album-2.svg",
+      "genre": "Synthwave",
+      "bpm": 118,
+      "lyrics": "Lampu biru menyapu aspal basah\nBayangan gedung menari di kaca\nKita melaju tanpa melihat jam\nKota ini tak pernah benar-benar diam\n\nSynth berdenyut di dalam dada\nJalanan kosong serasa milik kita\nTerus berlari menuju cakrawala\nSampai mentari menyapa jakarta",
+      "play_count": 312452,
+      "track_number": 1,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 4,
+      "album_id": 2,
+      "artist_id": 2,
+      "title": "Bayang Kota 2088",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-04-synth-city.wav",
+      "cover_url": "/media/covers/album-2.svg",
+      "genre": "Synthwave",
+      "bpm": 122,
+      "lyrics": "Sinyal radio datang dari masa depan\nDi langit ungu bintang bermunculan\nJejak cahaya jadi peta perjalanan\nMenembus malam tanpa keraguan\n\nNaikkan volume, biarkan bas menggema\nSetiap sudut kota berubah jadi panggung\nDi balik kabut neon yang menyala\nKita temukan mimpi yang tergantung",
+      "play_count": 228901,
+      "track_number": 2,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 5,
+      "album_id": 3,
+      "artist_id": 3,
+      "title": "Gitar di Beranda",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-05-acoustic-porch.wav",
+      "cover_url": "/media/covers/album-3.svg",
+      "genre": "Akustik",
+      "bpm": 92,
+      "lyrics": "Angin sore mampir di beranda rumah\nDaun mangga jatuh satu per satu\nSenar gitar bergetar perlahan\nMembawa pulang cerita masa lalu\n\nTak perlu janji yang terlalu tinggi\nCukup duduk bersama secangkir kopi\nTertawa ringan sampai hari berganti\nSederhana saja, hati terasa terisi",
+      "play_count": 165801,
+      "track_number": 1,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 6,
+      "album_id": 3,
+      "artist_id": 3,
+      "title": "Kopi Hitam Pagi",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-06-acoustic-morning.wav",
+      "cover_url": "/media/covers/album-3.svg",
+      "genre": "Akustik",
+      "bpm": 88,
+      "lyrics": "Sinar hangat masuk lewat celah tirai\nAroma kopi membangunkan mimpi\nBurung bernyanyi di dahan cemara\nMenyambut langkah baru hari ini\n\nBiarlah kemarin jadi pelajaran\nSimpan hangatnya dalam ingatan\nHari ini terbuka luas di depan\nMulai lagi dengan penuh senyuman",
+      "play_count": 119401,
+      "track_number": 2,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 7,
+      "album_id": 4,
+      "artist_id": 4,
+      "title": "Denyut Tengah Malam",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-07-house-pulse.wav",
+      "cover_url": "/media/covers/album-4.svg",
+      "genre": "Elektronik",
+      "bpm": 120,
+      "lyrics": "Gelombang bas merambat di ruang gelap\nCahaya hijau berputar perlahan\nLepaskan beban yang tadi membebani\nBiarkan tubuh mengikuti getaran\n\nSatu ketukan, dua langkah maju\nSemua suara menyatu jadi satu\nTak ada jarak di lantai ini\nHanya musik dan energi murni",
+      "play_count": 274602,
+      "track_number": 1,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 8,
+      "album_id": 4,
+      "artist_id": 4,
+      "title": "Ruang Biru Hening",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-08-ambient-space.wav",
+      "cover_url": "/media/covers/album-4.svg",
+      "genre": "Elektronik",
+      "bpm": 72,
+      "lyrics": "Melayang pelan di antara awan sunyi\nGema jauh seperti ombak di pantai\nWaktu terasa berhenti sejenak\nMemberi ruang untuk jiwa beristirahat\n\nHening bukanlah kosong tanpa arti\nDi dalamnya ada cahaya kecil\nMenuntun pikiran kembali jernih\nSeperti langit biru setelah badai",
+      "play_count": 98200,
+      "track_number": 2,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 9,
+      "album_id": 5,
+      "artist_id": 5,
+      "title": "Jazz Meja Sudut",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-09-jazz-corner.wav",
+      "cover_url": "/media/covers/album-5.svg",
+      "genre": "Jazz",
+      "bpm": 96,
+      "lyrics": "Dentum kontrabas di sudut kafe tua\nAroma kayu manis dan espresso hangat\nTuts piano menari bebas tanpa rencana\nMenghapus lelah yang sempat melekat\n\nDi luar sana hujan masih bercerita\nDi dalam sini lagu tak pernah usai\nBiarlah malam berjalan semestinya\nDengan irama jazz yang lembut dan santai",
+      "play_count": 134701,
+      "track_number": 1,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 10,
+      "album_id": 5,
+      "artist_id": 5,
+      "title": "Senyum Bossa Nova",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-10-bossa-smile.wav",
+      "cover_url": "/media/covers/album-5.svg",
+      "genre": "Jazz",
+      "bpm": 108,
+      "lyrics": "Langkah ringan menyusuri trotoar sore\nPayung warna-warni lewat di samping kita\nIrama bossa lembut mengalir pelan\nMembuat hari biasa terasa istimewa\n\nSatu senyuman cukup mengubah suasana\nSeperti akord mayor di tengah hujan\nTak butuh alasan untuk merasa bahagia\nDengarkan saja melodi yang menenangkan",
+      "play_count": 109350,
+      "track_number": 2,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 11,
+      "album_id": 6,
+      "artist_id": 6,
+      "title": "Pantai Saat Senja",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-11-citypop-coast.wav",
+      "cover_url": "/media/covers/album-6.svg",
+      "genre": "City Pop",
+      "bpm": 112,
+      "lyrics": "Langit jingga memantul di permukaan laut\nJendela mobil terbuka diterpa angin\nKaset lama berputar di dashboard tua\nMenyanyikan rindu yang sempat terpendam\n\nOmbak berkejaran menuju tepi pasir\nTertawa keras tanpa takut hari berakhir\nIni musim panas yang takkan terlupa\nTersimpan rapi dalam lagu berdua",
+      "play_count": 256902,
+      "track_number": 1,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 12,
+      "album_id": 6,
+      "artist_id": 6,
+      "title": "Kereta Terakhir",
+      "duration_sec": 24,
+      "audio_url": "/media/audio/track-12-dreampop-train.wav",
+      "cover_url": "/media/covers/album-6.svg",
+      "genre": "City Pop",
+      "bpm": 104,
+      "lyrics": "Stasiun tenang di ujung hari panjang\nLampu peron memanjang di rel besi\nWajah kota meluncur di luar kaca\nMenemani lagu di dalam earphone ini\n\nSampai bertemu di pemberhentian nanti\nMembawa kisah baru yang lebih berarti\nBiar kereta melaju menembus malam\nMembawa pulang hati yang kini tenteram",
+      "play_count": 193401,
+      "track_number": 2,
+      "is_explicit": 0,
+      "uploaded_by": null,
+      "created_at": "2026-12-25 07:09:56"
+    }
+  ],
+  "playlists": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "Fokus & Ngoding Malam",
+      "description": "Kombinasi lo-fi hangat, piano, dan ambient elektronik agar tetap fokus saat kerja atau belajar.",
+      "cover_url": "/media/covers/playlist-1.svg",
+      "accent_color": "#1b4332",
+      "is_public": 1,
+      "is_featured": 1,
+      "created_at": "2026-12-25 07:09:56",
+      "updated_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "name": "Perjalanan Malam Kota",
+      "description": "Synthwave dan city pop enerjik untuk menemani berkendara atau naik kereta malam.",
+      "cover_url": "/media/covers/playlist-2.svg",
+      "accent_color": "#581c87",
+      "is_public": 1,
+      "is_featured": 1,
+      "created_at": "2026-12-25 07:09:56",
+      "updated_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "name": "Santai Sore di Kafe",
+      "description": "Petikan akustik, jazz lembut, dan bossa nova ringan untuk menikmati kopi sore.",
+      "cover_url": "/media/covers/playlist-3.svg",
+      "accent_color": "#9a3412",
+      "is_public": 1,
+      "is_featured": 1,
+      "created_at": "2026-12-25 07:09:56",
+      "updated_at": "2026-12-25 07:09:56"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "name": "Top Hits Sonora",
+      "description": "Lagu-lagu paling sering diputar di Sonora minggu ini.",
+      "cover_url": "/media/covers/playlist-4.svg",
+      "accent_color": "#1d4ed8",
+      "is_public": 1,
+      "is_featured": 1,
+      "created_at": "2026-12-25 07:09:56",
+      "updated_at": "2026-12-25 07:09:56"
+    }
+  ],
+  "playlist_tracks": [
+    {
+      "playlist_id": 1,
+      "track_id": 1,
+      "position": 1,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 1,
+      "track_id": 2,
+      "position": 2,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 1,
+      "track_id": 8,
+      "position": 3,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 1,
+      "track_id": 9,
+      "position": 4,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 2,
+      "track_id": 3,
+      "position": 1,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 2,
+      "track_id": 4,
+      "position": 2,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 2,
+      "track_id": 11,
+      "position": 3,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 2,
+      "track_id": 12,
+      "position": 4,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 2,
+      "track_id": 7,
+      "position": 5,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 3,
+      "track_id": 5,
+      "position": 1,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 3,
+      "track_id": 6,
+      "position": 2,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 3,
+      "track_id": 9,
+      "position": 3,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 3,
+      "track_id": 10,
+      "position": 4,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 4,
+      "track_id": 3,
+      "position": 1,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 4,
+      "track_id": 7,
+      "position": 2,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 4,
+      "track_id": 11,
+      "position": 3,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 4,
+      "track_id": 4,
+      "position": 4,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 4,
+      "track_id": 12,
+      "position": 5,
+      "added_at": "2026-12-25 07:09:56"
+    },
+    {
+      "playlist_id": 4,
+      "track_id": 1,
+      "position": 6,
+      "added_at": "2026-12-25 07:09:56"
+    }
+  ],
+  "liked_tracks": [
+    {
+      "user_id": 1,
+      "track_id": 1,
+      "liked_at": "2026-12-25 07:09:56"
+    },
+    {
+      "user_id": 1,
+      "track_id": 3,
+      "liked_at": "2026-12-25 07:09:56"
+    },
+    {
+      "user_id": 1,
+      "track_id": 5,
+      "liked_at": "2026-12-25 07:09:56"
+    },
+    {
+      "user_id": 1,
+      "track_id": 11,
+      "liked_at": "2026-12-25 07:09:56"
+    }
+  ],
+  "followed_artists": [
+    {
+      "user_id": 1,
+      "artist_id": 1,
+      "followed_at": "2026-12-25 07:09:56"
+    },
+    {
+      "user_id": 1,
+      "artist_id": 2,
+      "followed_at": "2026-12-25 07:09:56"
+    },
+    {
+      "user_id": 1,
+      "artist_id": 6,
+      "followed_at": "2026-12-25 07:09:56"
+    }
+  ],
+  "play_history": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "track_id": 3,
+      "played_at": "2026-12-25 05:09:56",
+      "completed": 1
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "track_id": 1,
+      "played_at": "2026-12-25 06:09:56",
+      "completed": 1
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "track_id": 11,
+      "played_at": "2026-12-25 06:29:56",
+      "completed": 1
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "track_id": 9,
+      "played_at": "2026-12-25 06:54:56",
+      "completed": 1
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "track_id": 3,
+      "played_at": "2026-12-25 07:12:34",
+      "completed": 1
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "track_id": 7,
+      "played_at": "2026-12-25 07:12:58",
+      "completed": 1
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "track_id": 11,
+      "played_at": "2026-12-25 07:13:22",
+      "completed": 1
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "track_id": 3,
+      "played_at": "2026-12-25 07:13:23",
+      "completed": 1
+    },
+    {
+      "id": 9,
+      "user_id": 1,
+      "track_id": 7,
+      "played_at": "2026-12-25 07:13:47",
+      "completed": 1
+    },
+    {
+      "id": 10,
+      "user_id": 1,
+      "track_id": 1,
+      "played_at": "2026-12-25 07:13:54",
+      "completed": 1
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "track_id": 11,
+      "played_at": "2026-12-25 07:14:11",
+      "completed": 1
+    },
+    {
+      "id": 12,
+      "user_id": 1,
+      "track_id": 2,
+      "played_at": "2026-12-25 07:14:18",
+      "completed": 1
+    },
+    {
+      "id": 13,
+      "user_id": 1,
+      "track_id": 4,
+      "played_at": "2026-12-25 07:14:35",
+      "completed": 1
+    },
+    {
+      "id": 14,
+      "user_id": 1,
+      "track_id": 12,
+      "played_at": "2026-12-25 07:14:59",
+      "completed": 1
+    },
+    {
+      "id": 15,
+      "user_id": 1,
+      "track_id": 1,
+      "played_at": "2026-12-25 07:15:23",
+      "completed": 1
+    },
+    {
+      "id": 16,
+      "user_id": 1,
+      "track_id": 5,
+      "played_at": "2026-12-25 07:15:47",
+      "completed": 1
+    },
+    {
+      "id": 17,
+      "user_id": 1,
+      "track_id": 2,
+      "played_at": "2026-12-25 07:16:11",
+      "completed": 1
+    },
+    {
+      "id": 18,
+      "user_id": 1,
+      "track_id": 9,
+      "played_at": "2026-12-25 07:16:36",
+      "completed": 1
+    },
+    {
+      "id": 19,
+      "user_id": 1,
+      "track_id": 6,
+      "played_at": "2026-12-25 07:17:00",
+      "completed": 1
+    }
+  ],
+  "schema_sql": "-- ============================================================\n-- SONORA MUSIC STREAMING DATABASE SCHEMA (SQLite 3)\n-- Relasional, terindeks, dan mendukung foreign key constraints\n-- ============================================================\n\nPRAGMA foreign_keys = ON;\n\n-- 1. Tabel Pengguna (Users)\nCREATE TABLE IF NOT EXISTS users (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  username TEXT NOT NULL UNIQUE,\n  email TEXT NOT NULL UNIQUE,\n  password_hash TEXT NOT NULL,\n  display_name TEXT NOT NULL,\n  avatar_url TEXT,\n  role TEXT NOT NULL DEFAULT 'user' CHECK (role IN ('user', 'admin')),\n  created_at TEXT NOT NULL DEFAULT (datetime('now'))\n);\n\n-- 2. Tabel Sesi Login (Sessions)\nCREATE TABLE IF NOT EXISTS sessions (\n  token TEXT PRIMARY KEY,\n  user_id INTEGER NOT NULL,\n  expires_at TEXT NOT NULL,\n  created_at TEXT NOT NULL DEFAULT (datetime('now')),\n  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE\n);\n\n-- 3. Tabel Artis (Artists)\nCREATE TABLE IF NOT EXISTS artists (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  name TEXT NOT NULL UNIQUE,\n  bio TEXT DEFAULT '',\n  avatar_url TEXT,\n  banner_color TEXT DEFAULT '#1f4e3d',\n  verified INTEGER NOT NULL DEFAULT 1,\n  monthly_listeners INTEGER NOT NULL DEFAULT 0,\n  created_at TEXT NOT NULL DEFAULT (datetime('now'))\n);\n\n-- 4. Tabel Album (Albums)\nCREATE TABLE IF NOT EXISTS albums (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  artist_id INTEGER NOT NULL,\n  title TEXT NOT NULL,\n  cover_url TEXT,\n  release_year INTEGER NOT NULL DEFAULT 2026,\n  genre TEXT NOT NULL DEFAULT 'Pop',\n  accent_color TEXT DEFAULT '#1DB954',\n  created_at TEXT NOT NULL DEFAULT (datetime('now')),\n  FOREIGN KEY (artist_id) REFERENCES artists(id) ON DELETE CASCADE\n);\n\n-- 5. Tabel Lagu (Tracks)\nCREATE TABLE IF NOT EXISTS tracks (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  album_id INTEGER,\n  artist_id INTEGER NOT NULL,\n  title TEXT NOT NULL,\n  duration_sec INTEGER NOT NULL DEFAULT 0,\n  audio_url TEXT NOT NULL,\n  cover_url TEXT,\n  genre TEXT NOT NULL DEFAULT 'Pop',\n  bpm INTEGER DEFAULT 100,\n  lyrics TEXT DEFAULT '',\n  play_count INTEGER NOT NULL DEFAULT 0,\n  track_number INTEGER NOT NULL DEFAULT 1,\n  is_explicit INTEGER NOT NULL DEFAULT 0,\n  uploaded_by INTEGER,\n  created_at TEXT NOT NULL DEFAULT (datetime('now')),\n  FOREIGN KEY (album_id) REFERENCES albums(id) ON DELETE SET NULL,\n  FOREIGN KEY (artist_id) REFERENCES artists(id) ON DELETE CASCADE,\n  FOREIGN KEY (uploaded_by) REFERENCES users(id) ON DELETE SET NULL\n);\n\n-- 6. Tabel Playlist (Playlists)\nCREATE TABLE IF NOT EXISTS playlists (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  user_id INTEGER NOT NULL,\n  name TEXT NOT NULL,\n  description TEXT DEFAULT '',\n  cover_url TEXT,\n  accent_color TEXT DEFAULT '#2e3f6b',\n  is_public INTEGER NOT NULL DEFAULT 1,\n  is_featured INTEGER NOT NULL DEFAULT 0,\n  created_at TEXT NOT NULL DEFAULT (datetime('now')),\n  updated_at TEXT NOT NULL DEFAULT (datetime('now')),\n  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE\n);\n\n-- 7. Relasi Banyak-ke-Banyak: Lagu dalam Playlist\nCREATE TABLE IF NOT EXISTS playlist_tracks (\n  playlist_id INTEGER NOT NULL,\n  track_id INTEGER NOT NULL,\n  position INTEGER NOT NULL DEFAULT 0,\n  added_at TEXT NOT NULL DEFAULT (datetime('now')),\n  PRIMARY KEY (playlist_id, track_id),\n  FOREIGN KEY (playlist_id) REFERENCES playlists(id) ON DELETE CASCADE,\n  FOREIGN KEY (track_id) REFERENCES tracks(id) ON DELETE CASCADE\n);\n\n-- 8. Tabel Lagu Disukai (Liked Tracks)\nCREATE TABLE IF NOT EXISTS liked_tracks (\n  user_id INTEGER NOT NULL,\n  track_id INTEGER NOT NULL,\n  liked_at TEXT NOT NULL DEFAULT (datetime('now')),\n  PRIMARY KEY (user_id, track_id),\n  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,\n  FOREIGN KEY (track_id) REFERENCES tracks(id) ON DELETE CASCADE\n);\n\n-- 9. Tabel Riwayat Pemutaran (Play History)\nCREATE TABLE IF NOT EXISTS play_history (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  user_id INTEGER NOT NULL,\n  track_id INTEGER NOT NULL,\n  played_at TEXT NOT NULL DEFAULT (datetime('now')),\n  completed INTEGER NOT NULL DEFAULT 1,\n  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,\n  FOREIGN KEY (track_id) REFERENCES tracks(id) ON DELETE CASCADE\n);\n\n-- 10. Tabel Artis yang Diikuti (Followed Artists)\nCREATE TABLE IF NOT EXISTS followed_artists (\n  user_id INTEGER NOT NULL,\n  artist_id INTEGER NOT NULL,\n  followed_at TEXT NOT NULL DEFAULT (datetime('now')),\n  PRIMARY KEY (user_id, artist_id),\n  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,\n  FOREIGN KEY (artist_id) REFERENCES artists(id) ON DELETE CASCADE\n);\n\n-- ============================================================\n-- INDEXES untuk performa pencarian & query cepat\n-- ============================================================\nCREATE INDEX IF NOT EXISTS idx_tracks_artist ON tracks(artist_id);\nCREATE INDEX IF NOT EXISTS idx_tracks_album ON tracks(album_id);\nCREATE INDEX IF NOT EXISTS idx_tracks_genre ON tracks(genre);\nCREATE INDEX IF NOT EXISTS idx_tracks_title ON tracks(title);\nCREATE INDEX IF NOT EXISTS idx_tracks_play_count ON tracks(play_count DESC);\nCREATE INDEX IF NOT EXISTS idx_albums_artist ON albums(artist_id);\nCREATE INDEX IF NOT EXISTS idx_playlists_user ON playlists(user_id);\nCREATE INDEX IF NOT EXISTS idx_playlist_tracks_order ON playlist_tracks(playlist_id, position);\nCREATE INDEX IF NOT EXISTS idx_play_history_user ON play_history(user_id, played_at DESC);\nCREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id);\n"
+}

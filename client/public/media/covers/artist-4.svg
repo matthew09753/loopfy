@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="55%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#0b0b0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  
+        <circle cx="300" cy="300" r="200" fill="#ffffff" fill-opacity="0.09"/>
+        <circle cx="300" cy="300" r="138" fill="#6ee7b7" fill-opacity="0.36"/>
+        
+  <text x="300" y="328" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="112" fill="#ffffff" letter-spacing="-4">RR</text>
+  
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="55%" stop-color="#7e22ce"/>
+      <stop offset="100%" stop-color="#0b0b0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  
+        <circle cx="300" cy="260" r="130" fill="#e879f9" fill-opacity="0.88"/>
+        <rect x="0" y="290" width="600" height="310" fill="#3b0764" fill-opacity="0.72"/>
+        <rect x="0" y="310" width="600" height="8" fill="#e879f9" fill-opacity="0.65"/>
+        <rect x="0" y="340" width="600" height="12" fill="#e879f9" fill-opacity="0.48"/>
+        <rect x="0" y="382" width="600" height="18" fill="#e879f9" fill-opacity="0.32"/>
+        <rect x="0" y="435" width="600" height="24" fill="#e879f9" fill-opacity="0.2"/>
+        
+  
+  
+        <rect x="42" y="42" width="99" height="38" rx="19" fill="#000000" fill-opacity="0.38"/>
+        <text x="59" y="67" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="16" fill="#ffffff" letter-spacing="1.5">MALAM</text>
+        
+</svg>
